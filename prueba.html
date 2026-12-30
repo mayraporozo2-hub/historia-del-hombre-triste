@@ -1,0 +1,5 @@
+<body><span style="font:800 20px 'Baloo 2'">añ</span><span style="font:700 20px Caveat">añ</span><span style="font:900 20px Alegreya">añ</span><canvas id=c></canvas><script src=base.js></script><script src=gente.js></script><script src=cuerpo.js></script><script src=cosas.js></script><script src=fondos.js></script><script>
+const cv=document.getElementById('c');function hoja(f,w,h,q=.9){cv.width=w;cv.height=h;const g=cv.getContext('2d');g.imageSmoothingQuality='high';new Function('c',f)(g);return cv.toDataURL('image/jpeg',q)}
+</script>
+<script>const fondo=(k,f,b=0)=>cache('f_'+k+'_'+b,1400,2100,(o)=>{o.translate(160,90);f(o);o.setTransform(1,0,0,1,0,0);papel(o,.15,1)}),pon=(c,k,f,b=0)=>c.drawImage(fondo(k,f,b),-160,-90);
+function cuad(c,i,f,s=.5){c.save();c.translate((i%5)*(1080*s+10),Math.floor(i/5)*(1920*s+10));c.scale(s,s);c.beginPath();c.rect(0,0,1080,1920);c.clip();f(c);c.restore()}</script>

@@ -1,0 +1,17 @@
+# Lo que se vuelve a generar al hacer los videos
+videos/
+trabajo/
+p*/voz.js
+p*/voz.npy
+p*/mix.wav
+p*/musica.mid
+p*/musica_m.wav
+voz2/paradee_dur.onnx
+__pycache__/
+
+# Lo que se instala o se descarga aparte
+node_modules/
+asr/
+
+# Claves
+.env*
